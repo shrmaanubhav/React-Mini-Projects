@@ -1,0 +1,39 @@
+.heading {
+  font-size: 3.5rem;
+  color: black;
+}
+
+.form-section {
+  display: flex;
+  row-gap: 5rem;
+  background-color: beige;
+  text-align: center;
+  justify-content: center;
+  max-width: 100%;
+  min-height: 100vh;
+  min-width: 50vh;
+}
+
+.main_area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+button {
+  background-color: rgb(67, 67, 248);
+  color: white;
+  border-radius: 0.21rem;
+  border: none;
+  height: 1.5rem;
+  width: 3.5rem;
+  font-weight: bold;
+  justify-content: center;
+  align-items: center;
+}
+
+button:hover {
+  background-color: blue;
+  scale: 1.12;
+}
