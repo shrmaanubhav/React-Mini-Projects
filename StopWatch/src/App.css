@@ -1,0 +1,38 @@
+.stopwatch-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #f0f4f8;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.stopwatch-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.time-display {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.button-group button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background-color: #0077ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button-group button:hover {
+  background-color: #005fc0;
+}
